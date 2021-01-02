@@ -1,7 +1,7 @@
 ## API 명세서
 
 ## 개요
-- [개요]() 
+- [개요](https://github.com/nneaning/meaning_Server/wiki) 
 
 ## 홈
 - [POST] [로그인](https://github.com/nneaning/meaning_Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
