@@ -4,22 +4,22 @@
 - [개요]() 
 
 ## 홈
-- [POST] [로그인]()
-- [POST] [회원가입]()
-- [PUT] [토큰 재발급]()
+- [POST] [로그인](https://github.com/nneaning/meaning_Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
+- [POST] [회원가입](https://github.com/nneaning/meaning_Server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
+- [PUT] [토큰 재발급](https://github.com/nneaning/meaning_Server/wiki/%ED%86%A0%ED%81%B0-%EC%9E%AC%EB%B0%9C%EA%B8%89)
 
 ## 사용자
-- [PUT] [온보드]()
-- [GET] [마이페이지]()
-- [POST] [타임스탬프 작성]()
-- [GET] [타임스탬프 상세보기]()
+- [PUT] [온보드](https://github.com/nneaning/meaning_Server/wiki/%EC%98%A8%EB%B3%B4%EB%93%9C)
+- [GET] [마이페이지](https://github.com/nneaning/meaning_Server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80)
+- [POST] [타임스탬프 작성](https://github.com/nneaning/meaning_Server/wiki/%ED%83%80%EC%9E%84%EC%8A%A4%ED%83%AC%ED%94%84-%EC%9E%91%EC%84%B1)
+- [GET] [타임스탬프 상세보기](https://github.com/nneaning/meaning_Server/wiki/%ED%83%80%EC%9E%84%EC%8A%A4%ED%83%AC%ED%94%84-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)
   
 ## 그룹
-- [GET] [그룹 리스트]() 
-- [GET] [그룹 상세보기]()
-- [POST] [그룹 참가 신청]()
-- [POST] [그룹 생성]() 
-- [POST] [그룹 이미지 추가]()
-- [PUT] [그룹 이미지 수정]()
-- [GET] [그룹 내부 피드]()
-- [GET] [그룹 설정]()
+- [GET] [그룹 리스트](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EB%A6%AC%EC%8A%A4%ED%8A%B8) 
+- [GET] [그룹 상세보기](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)
+- [POST] [그룹 참가 신청](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EC%B0%B8%EA%B0%80-%EC%8B%A0%EC%B2%AD)
+- [POST] [그룹 생성](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EC%83%9D%EC%84%B1) 
+- [POST] [그룹 이미지 추가](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%B6%94%EA%B0%80)
+- [PUT] [그룹 이미지 수정](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%88%98%EC%A0%95)
+- [GET] [그룹 내부 피드](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EB%82%B4%EB%B6%80-%ED%94%BC%EB%93%9C)
+- [GET] [그룹 설정](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EC%84%A4%EC%A0%95)
