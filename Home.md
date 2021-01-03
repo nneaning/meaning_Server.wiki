@@ -95,21 +95,6 @@
 
 ```
 
-**[그룹 이미지 추가](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%B6%94%EA%B0%80)**
-
-```
-|__ 
-|__ 
-
-```
-
-**[그룹 이미지 수정](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%88%98%EC%A0%95)**
-
-```
-|__ 
-|__ 
-
-```
 
 **[그룹 내부 피드](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EB%82%B4%EB%B6%80-%ED%94%BC%EB%93%9C)**
 
