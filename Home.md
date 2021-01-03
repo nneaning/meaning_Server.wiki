@@ -95,9 +95,8 @@
 **[그룹 내부 피드](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EB%82%B4%EB%B6%80-%ED%94%BC%EB%93%9C)**
 
 ```
-|__ 
-|__ 
-
+|__ 헤더 토큰 유무 확인
+|__ 그룹이 존재하지 않는 경우
 ```
 
 
