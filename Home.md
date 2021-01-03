@@ -103,7 +103,6 @@
 **[그룹 설정](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EC%84%A4%EC%A0%95)**
 
 ```
-|__ 
-|__ 
-
+|__ 헤더 토큰 유무 확인
+|__ 그룹이 존재하지 않는 경우
 ```
