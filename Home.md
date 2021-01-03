@@ -65,9 +65,7 @@
 **[그룹 리스트](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EB%A6%AC%EC%8A%A4%ED%8A%B8)**
 
 ```
-|__ 
-|__ 
-
+|__ 헤더 토큰 유무 확인
 ```
 
 **[그룹 상세보기](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)**
