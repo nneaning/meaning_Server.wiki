@@ -81,7 +81,6 @@
 |__ 헤더 토큰 유무 확인
 |__ 파라미터 확인
 |__ 그룹 가입 여부 확인
-
 ```
 
 **[그룹 생성](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EC%83%9D%EC%84%B1)**
