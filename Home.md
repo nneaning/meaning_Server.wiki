@@ -35,9 +35,8 @@
 **[온보드](https://github.com/nneaning/meaning_Server/wiki/%EC%98%A8%EB%B3%B4%EB%93%9C)**
 
 ```
-|__ 
-|__ 
-
+|__ 헤더 토큰 유무 확인
+|__ 닉네임 중복 확인
 ```
 
 **[마이페이지](https://github.com/nneaning/meaning_Server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80)**
