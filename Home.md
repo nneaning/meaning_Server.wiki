@@ -71,16 +71,16 @@
 **[그룹 상세보기](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)**
 
 ```
-|__ 
-|__ 
-
+|__ 헤더 토큰 유무 확인
+|__ 파라미터 확인
 ```
 
 **[그룹 참가 신청](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EC%B0%B8%EA%B0%80-%EC%8B%A0%EC%B2%AD)**
 
 ```
-|__ 
-|__ 
+|__ 헤더 토큰 유무 확인
+|__ 파라미터 확인
+|__ 그룹 가입 여부 확인
 
 ```
 
