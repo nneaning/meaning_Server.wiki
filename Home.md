@@ -35,15 +35,15 @@
 
 ```
 |__ 헤더 토큰 유무 확인
+|__ 토큰 만료 확인
+|__ 토큰 유효성 확인
 |__ 닉네임 중복 확인
 ```
 
 **[마이페이지](https://github.com/nneaning/meaning_Server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80)**
 
 ```
-|__ 
-|__ 
-
+|__ 헤더 토큰 유무 확인
 ```
 
 **[타임스탬프 작성](https://github.com/nneaning/meaning_Server/wiki/%ED%83%80%EC%9E%84%EC%8A%A4%ED%83%AC%ED%94%84-%EC%9E%91%EC%84%B1)**
