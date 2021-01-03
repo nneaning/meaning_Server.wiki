@@ -47,8 +47,8 @@
 **[타임스탬프 작성](https://github.com/nneaning/meaning_Server/wiki/%ED%83%80%EC%9E%84%EC%8A%A4%ED%83%AC%ED%94%84-%EC%9E%91%EC%84%B1)**
 
 ```
-|__ 
-|__ 
+|__ 헤더 토큰 유무 확인
+|__ 입력값 확인
 
 ```
 
