@@ -3,7 +3,7 @@
 
 ## 홈
 
-**[로그인](https://github.com/nneaning/meaning_Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)**
+**[로그인](https://github.com/nneaning/meaning_Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)** (완료)
 
 ```
 |__ 입력값 확인
@@ -11,14 +11,14 @@
 |__ 토큰 생성
 ```
 
-**[회원가입](https://github.com/nneaning/meaning_Server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)**
+**[회원가입](https://github.com/nneaning/meaning_Server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)** (완료)
 
 ```
 |__ 입력값 확인
 |__ 중복된 이메일 확인
 ```
 
-**[토큰 재발급](https://github.com/nneaning/meaning_Server/wiki/%ED%86%A0%ED%81%B0-%EC%9E%AC%EB%B0%9C%EA%B8%89)**
+**[토큰 재발급](https://github.com/nneaning/meaning_Server/wiki/%ED%86%A0%ED%81%B0-%EC%9E%AC%EB%B0%9C%EA%B8%89)** (완료)
 
 ```
 |__ 헤더 토큰값 확인
