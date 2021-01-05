@@ -38,7 +38,7 @@
 |__ 닉네임 중복 확인
 ```
 
-**[마이페이지](https://github.com/nneaning/meaning_Server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80)**
+**[마이페이지](https://github.com/nneaning/meaning_Server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80)** (완료)
 
 ```
 |__ 헤더 토큰 유무 확인
