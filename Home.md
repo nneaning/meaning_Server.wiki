@@ -31,7 +31,7 @@
 
 ## 사용자
 
-**[온보드](https://github.com/nneaning/meaning_Server/wiki/%EC%98%A8%EB%B3%B4%EB%93%9C)**
+**[온보드](https://github.com/nneaning/meaning_Server/wiki/%EC%98%A8%EB%B3%B4%EB%93%9C)** (완료)
 
 ```
 |__ 헤더 토큰 유무 확인
@@ -75,7 +75,7 @@
 |__ 파라미터 확인
 ```
 
-**[그룹 참가 신청](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EC%B0%B8%EA%B0%80-%EC%8B%A0%EC%B2%AD)**
+**[그룹 참가 신청](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EC%B0%B8%EA%B0%80-%EC%8B%A0%EC%B2%AD)** (완료)
 
 ```
 |__ 헤더 토큰 유무 확인
