@@ -14,6 +14,7 @@
 - [POST] [타임스탬프 작성](https://github.com/nneaning/meaning_Server/wiki/%ED%83%80%EC%9E%84%EC%8A%A4%ED%83%AC%ED%94%84-%EC%9E%91%EC%84%B1)
 - [GET] [타임스탬프 상세보기](https://github.com/nneaning/meaning_Server/wiki/%ED%83%80%EC%9E%84%EC%8A%A4%ED%83%AC%ED%94%84-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)
 - [POST] [자기 회고 및 일기 작성](https://github.com/nneaning/meaning_Server/wiki/%EC%9E%90%EA%B8%B0-%ED%9A%8C%EA%B3%A0-%EB%B0%8F-%EC%9D%BC%EA%B8%B0-%EC%9E%91%EC%84%B1)
+- [POST] [짧은 독서 작성](https://github.com/nneaning/meaning_Server/wiki/%EC%A7%A7%EC%9D%80-%EB%8F%85%EC%84%9C-%EC%9E%91%EC%84%B1)
   
 ## 그룹
 - [GET] [그룹 리스트](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EB%A6%AC%EC%8A%A4%ED%8A%B8) 
