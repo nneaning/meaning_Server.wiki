@@ -6,7 +6,7 @@
 ## 홈
 - [POST] [로그인](https://github.com/nneaning/meaning_Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 - [POST] [회원가입](https://github.com/nneaning/meaning_Server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
-- [PUT] [토큰 재발급 (작성중)](https://github.com/nneaning/meaning_Server/wiki/%ED%86%A0%ED%81%B0-%EC%9E%AC%EB%B0%9C%EA%B8%89)
+- [PUT] [토큰 재발급](https://github.com/nneaning/meaning_Server/wiki/%ED%86%A0%ED%81%B0-%EC%9E%AC%EB%B0%9C%EA%B8%89)
 
 ## 사용자
 - [PUT] [온보드](https://github.com/nneaning/meaning_Server/wiki/%EC%98%A8%EB%B3%B4%EB%93%9C)
