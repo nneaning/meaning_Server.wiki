@@ -3,7 +3,7 @@
 
 ## 홈
 
-**[로그인](https://github.com/nneaning/meaning_Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)** (완료)
+**[로그인](https://github.com/nneaning/meaning_Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)**
 
 ```
 |__ 입력값 확인
@@ -11,14 +11,14 @@
 |__ 토큰 생성
 ```
 
-**[회원가입](https://github.com/nneaning/meaning_Server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)** (완료)
+**[회원가입](https://github.com/nneaning/meaning_Server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)**
 
 ```
 |__ 입력값 확인
 |__ 중복된 이메일 확인
 ```
 
-**[토큰 재발급](https://github.com/nneaning/meaning_Server/wiki/%ED%86%A0%ED%81%B0-%EC%9E%AC%EB%B0%9C%EA%B8%89)** (완료)
+**[토큰 재발급](https://github.com/nneaning/meaning_Server/wiki/%ED%86%A0%ED%81%B0-%EC%9E%AC%EB%B0%9C%EA%B8%89)**
 
 ```
 |__ 헤더 토큰값 확인
@@ -31,14 +31,14 @@
 
 ## 사용자
 
-**[온보드](https://github.com/nneaning/meaning_Server/wiki/%EC%98%A8%EB%B3%B4%EB%93%9C)** (완료)
+**[온보드](https://github.com/nneaning/meaning_Server/wiki/%EC%98%A8%EB%B3%B4%EB%93%9C)**
 
 ```
 |__ 헤더 토큰 유무 확인
 |__ 닉네임 중복 확인
 ```
 
-**[마이페이지](https://github.com/nneaning/meaning_Server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80)** (완료)
+**[마이페이지](https://github.com/nneaning/meaning_Server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80)**
 
 ```
 |__ 헤더 토큰 유무 확인
@@ -75,7 +75,7 @@
 |__ 파라미터 확인
 ```
 
-**[그룹 참가 신청](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EC%B0%B8%EA%B0%80-%EC%8B%A0%EC%B2%AD)** (완료)
+**[그룹 참가 신청](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EC%B0%B8%EA%B0%80-%EC%8B%A0%EC%B2%AD)**
 
 ```
 |__ 헤더 토큰 유무 확인
