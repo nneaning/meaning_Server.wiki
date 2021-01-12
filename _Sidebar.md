@@ -25,6 +25,7 @@
 - [GET] [그룹 내부 피드](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EB%82%B4%EB%B6%80-%ED%94%BC%EB%93%9C)
 - [GET] [그룹 설정](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EC%84%A4%EC%A0%95)
 
-## 운영 및 관리
+## 개발, 운영 및 관리
 - [POST] [오늘 하루 다짐 문구 업로드](https://github.com/nneaning/meaning_Server/wiki/%EC%98%A4%EB%8A%98-%ED%95%98%EB%A3%A8-%EB%8B%A4%EC%A7%90-%EC%9E%91%EC%84%B1)
 - [POST] [그룹 이미지 등록](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EB%93%B1%EB%A1%9D)
+- [DELETE] [온보드 정보 삭제]
