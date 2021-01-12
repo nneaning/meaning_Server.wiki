@@ -12,7 +12,7 @@
 - [PUT] [온보드](https://github.com/nneaning/meaning_Server/wiki/%EC%98%A8%EB%B3%B4%EB%93%9C)
 - [GET] [마이페이지](https://github.com/nneaning/meaning_Server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80)
 - [POST] [타임스탬프 작성](https://github.com/nneaning/meaning_Server/wiki/%ED%83%80%EC%9E%84%EC%8A%A4%ED%83%AC%ED%94%84-%EC%9E%91%EC%84%B1)
-- [GET] [타임스탬프 상세보기 (작성중)](https://github.com/nneaning/meaning_Server/wiki/%ED%83%80%EC%9E%84%EC%8A%A4%ED%83%AC%ED%94%84-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)
+- [GET] [타임스탬프 상세보기](https://github.com/nneaning/meaning_Server/wiki/%ED%83%80%EC%9E%84%EC%8A%A4%ED%83%AC%ED%94%84-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)
 - [GET] [오늘 하루 다짐](https://github.com/nneaning/meaning_Server/wiki/%EC%98%A4%EB%8A%98-%ED%95%98%EB%A3%A8-%EB%8B%A4%EC%A7%90-%EB%AC%B8%EA%B5%AC-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
 - [POST] [자기 회고 및 일기 작성](https://github.com/nneaning/meaning_Server/wiki/%EC%9E%90%EA%B8%B0-%ED%9A%8C%EA%B3%A0-%EB%B0%8F-%EC%9D%BC%EA%B8%B0-%EC%9E%91%EC%84%B1)
 - [POST] [짧은 독서 작성](https://github.com/nneaning/meaning_Server/wiki/%EC%A7%A7%EC%9D%80-%EB%8F%85%EC%84%9C-%EC%9E%91%EC%84%B1)
