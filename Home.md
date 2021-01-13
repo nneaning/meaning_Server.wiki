@@ -117,15 +117,6 @@
 |__ 이름 중복
 ```
 
-**[그룹 이미지 등록](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EB%93%B1%EB%A1%9D)**
-
-```
-|__ 헤더 토큰 유무 확인
-|__ 파라미터 확인
-|__ 이미지 이름 중복
-```
-
-
 **[그룹 내부 피드](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EB%82%B4%EB%B6%80-%ED%94%BC%EB%93%9C)**
 
 ```
@@ -146,8 +137,18 @@
 
 ## 개발, 운영 및 관리
 
-**[그룹 리스트](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EB%A6%AC%EC%8A%A4%ED%8A%B8)**
+**[오늘 하루 다짐 문구 업로드](https://github.com/nneaning/meaning_Server/wiki/%EC%98%A4%EB%8A%98-%ED%95%98%EB%A3%A8-%EB%8B%A4%EC%A7%90-%EC%9E%91%EC%84%B1)**
+
+```
+|__ 유효한 날짜 포멧 입력 확인 
+|__ 같은 날 보여줄 문구 중복 확인
+|__ 문구 중복 확인
+```
+
+**[그룹 이미지 등록](https://github.com/nneaning/meaning_Server/wiki/%EA%B7%B8%EB%A3%B9-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EB%93%B1%EB%A1%9D)**
 
 ```
 |__ 헤더 토큰 유무 확인
+|__ 파라미터 확인
+|__ 이미지 이름 중복
 ```
