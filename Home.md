@@ -152,3 +152,10 @@
 |__ 파라미터 확인
 |__ 이미지 이름 중복
 ```
+
+**[온보드 삭제](https://github.com/nneaning/meaning_Server/wiki/%EC%98%A8%EB%B3%B4%EB%93%9C-%EC%82%AD%EC%A0%9C)**
+
+```
+|__ 파라미터 확인
+|__ 유저 확인
+```
