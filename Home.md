@@ -89,6 +89,7 @@
 ## 그룹
 
 **[가입 그룹 조회](https://github.com/nneaning/meaning_Server/wiki/%EA%B0%80%EC%9E%85-%EA%B7%B8%EB%A3%B9-%EC%A1%B0%ED%9A%8C)**
+```
 |__ 헤더 토큰 유무 확인
 ```
 
